@@ -4,6 +4,8 @@ A browser-based portfolio management tool for Bangladesh stock market (DSE/CSE) 
 
 Built by **Mashrup Hasan** at [Nogori.ai](https://nogori.ai).
 
+**Current version: StockTrek v2.21** (`index.html`, hosted on Firebase). See [CHANGELOG.md](CHANGELOG.md) for the full version history and [docs/version-notes](docs/version-notes/) for detailed release notes. The Apps Script data service that supplies record dates and price history is in [apps-script](apps-script/).
+
 ---
 
 ## Features
